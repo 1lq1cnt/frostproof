@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "frostproof",
+	"version": "${version}",
+	"name": "Frostproof",
+	"description": "Conquer 26.4's Deep Freeze without ditching your armor — Frost Torches that never melt icicles, a rechargeable Hand Warmer, and Ice Cleats for Brittle Ice.",
+	"authors": [
+		"Oleg"
+	],
+	"license": "MIT",
+	"icon": "assets/frostproof/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.oleg.frostproof.Frostproof"
+		],
+		"client": [
+			"com.oleg.frostproof.client.FrostproofClient"
+		],
+		"fabric-datagen": [
+			"com.oleg.frostproof.client.FrostproofDataGenerator"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
