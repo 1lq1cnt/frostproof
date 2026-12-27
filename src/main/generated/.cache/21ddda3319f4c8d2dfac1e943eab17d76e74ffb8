@@ -1,0 +1,9 @@
+// 26.4.1	-999999999-01-01T00:00:00	Frostproof/Model Definitions
+400a98baa10c46757a2c3a80edd1bb7b219d4e50 assets/frostproof/blockstates/frost_torch.json
+7a4ff59659f3b29e2fe09fb71a370381887f5c50 assets/frostproof/blockstates/frost_wall_torch.json
+2eca04d2cea4d721be55e4a9d343053edc6020a4 assets/frostproof/items/frost_torch.json
+df93e684fd6a8611f04ccbc6b3a5baf866756075 assets/frostproof/items/hand_warmer.json
+de90d3a95cc43609e7873525af7a6564b0b7a16a assets/frostproof/models/block/frost_torch.json
+b0744365667fbb367117dcb044ffc805b2a2ac76 assets/frostproof/models/block/frost_wall_torch.json
+b115423e22bcfb9672848f5bc09bee4338cf147d assets/frostproof/models/item/frost_torch.json
+a0f418d918a38e720dcbcb9dac0eae35eea15fc8 assets/frostproof/models/item/hand_warmer.json

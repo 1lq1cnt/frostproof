@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "minecraft:snow_block",
+    "T": "minecraft:torch"
+  },
+  "pattern": [
+    " T ",
+    "TST",
+    " T "
+  ],
+  "result": {
+    "count": 4,
+    "id": "frostproof:frost_torch"
+  }
+}

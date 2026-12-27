@@ -1,0 +1,9 @@
+{
+  "block.frostproof.frost_torch": "Frost Torch",
+  "enchantment.frostproof.ice_cleats": "Ice Cleats",
+  "item.frostproof.hand_warmer": "Hand Warmer",
+  "tooltip.frostproof.hand_warmer.charge": "Charge: %1$s/%2$s",
+  "tooltip.frostproof.hand_warmer.refuel": "Right-click with Coal (+60) or Blaze Powder (+240) to refuel",
+  "tooltip.frostproof.hand_warmer.state_off": "Inactive (Right-click to turn on)",
+  "tooltip.frostproof.hand_warmer.state_on": "Active (Right-click to turn off)"
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "frostproof:block/frost_torch"
+    }
+  }
+}
