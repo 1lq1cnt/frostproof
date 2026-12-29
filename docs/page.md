@@ -51,4 +51,10 @@ deep freeze, ice caves, brittle ice, icicles, freezing, warmth, frost torch, han
 
 Side: Client and Server
 License: MIT
+
+=== Published Project Links (1.0.0) ===
+Modrinth:   https://modrinth.com/mod/frostproof (ID: KlF83p2o)
+CurseForge: https://www.curseforge.com/minecraft/mc-mods/frostproof (ID: 1915793)
+Web icon:   docs/icon-512.png (32x32->512x512 NearestNeighbor pixel art)
+Follow-up:  Sync embedded src/main/resources/assets/frostproof/icon.png in 1.0.1
 -->
